@@ -16,7 +16,7 @@ spec:
      spec:
        containers:
         - name: mavenwebapplication
-          image: madhusudhandevops/maven-web-application:VERSION
+          image: madhusudhandevops/maven-web-application2026:VERSION
           ports:
             - containerPort: 8080
 
